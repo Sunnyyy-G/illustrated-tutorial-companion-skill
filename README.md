@@ -5,7 +5,7 @@
 ## 文件结构
 
 ```text
-tutorial-companion-skill/
+illustrated-tutorial-companion/
 ├── SKILL.md                          # 核心 Skill 指令
 ├── README.md                         # 使用说明
 └── templates/
@@ -16,7 +16,7 @@ tutorial-companion-skill/
 
 ### 方式 A：使用 Skill（推荐）
 
-1. 将 `tutorial-companion-skill` 文件夹安装/导入到 Agent 支持的 Skills 目录，或直接把 `SKILL.md` 提供给 Agent。
+1. 将 `illustrated-tutorial-companion` 文件夹安装/导入到 Agent 支持的 Skills 目录，或直接把 `SKILL.md` 提供给 Agent。
 2. 上传本次要学习的教程文件（PDF、DOCX、PPTX、Markdown 等）。
 3. 输入：
 
