@@ -1,6 +1,6 @@
 # 通用启动 Prompt｜全彩绘趣味伴读版·逐节精讲版
 
-请使用我同时提供的 **`illustrated-tutorial-companion` Skill**，并以我本次上传的教程/教材/技术文档作为唯一核心依据，将其制作成一份：
+请使用我同时提供的 **`illustrated-tutorial-companion-skill` Skill**，并以我本次上传的教程/教材/技术文档作为唯一核心依据，将其制作成一份：
 
 **《[请根据原资料自动命名]——零基础全彩绘趣味伴读版·逐节精讲版》**
 

@@ -1,5 +1,5 @@
 ---
-name: illustrated-tutorial-companion
+name: illustrated-tutorial-companion-skill
 description: 将用户提供的教程、教材或技术文档，制作成面向零基础读者的全彩绘趣味伴读版与逐节精讲版；保留原资料结构和专业深度，增加分层讲解、案例、术语卡、真实插画、流程图、练习及完整性校验。
 ---
 

@@ -5,7 +5,7 @@
 ## 文件结构
 
 ```text
-illustrated-tutorial-companion/
+illustrated-tutorial-companion-skill/
 ├── SKILL.md                          # 核心 Skill 指令
 ├── README.md                         # 使用说明
 └── templates/
@@ -16,11 +16,11 @@ illustrated-tutorial-companion/
 
 ### 方式 A：使用 Skill（推荐）
 
-1. 将 `illustrated-tutorial-companion` 文件夹安装/导入到 Agent 支持的 Skills 目录，或直接把 `SKILL.md` 提供给 Agent。
+1. 将 `illustrated-tutorial-companion-skill` 文件夹安装/导入到 Agent 支持的 Skills 目录，或直接把 `SKILL.md` 提供给 Agent。
 2. 上传本次要学习的教程文件（PDF、DOCX、PPTX、Markdown 等）。
 3. 输入：
 
-   > 请使用 `illustrated-tutorial-companion` Skill，将我上传的教程制作成《全彩绘趣味伴读版·逐节精讲版》。请完整读取原资料，保留原有结构和专业内容，按章节、按小节逐节精讲，实际制作并嵌入彩色插画和图解，按 Skill 的流程完成全部内容与验收。
+   > 请使用 `illustrated-tutorial-companion-skill` Skill，将我上传的教程制作成《全彩绘趣味伴读版·逐节精讲版》。请完整读取原资料，保留原有结构和专业内容，按章节、按小节逐节精讲，实际制作并嵌入彩色插画和图解，按 Skill 的流程完成全部内容与验收。
 
 ### 方式 B：只使用 Prompt
 
